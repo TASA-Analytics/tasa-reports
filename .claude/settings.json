@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash tasa_team/flux_greeting.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
