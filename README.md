@@ -16,7 +16,9 @@ A growing collection of interactive data stories built on TASA's global emission
 
 ## Contributing a Report
 
-See [docs/REPORT_BRIEF.md](docs/REPORT_BRIEF.md) for story options, starter prompts, and session flow.
+**New to coding?** Start here: [docs/GETTING_STARTED.md](docs/GETTING_STARTED.md) — takes you from downloading VS Code to a working chart in your browser, no experience needed.
+
+**Ready to build?** See [docs/REPORT_BRIEF.md](docs/REPORT_BRIEF.md) for story options, starter prompts, and session flow.
 
 Short version:
 
